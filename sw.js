@@ -1,4 +1,4 @@
-const CACHE_NAME = 'krafted-siparis-v1';
+const CACHE_NAME = 'krafted-siparis-v2';
 const ASSETS = [
   './',
   './index.html',
